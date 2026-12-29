@@ -1,0 +1,771 @@
+{
+    "levelName": "Lv1_1",
+    "sizeX": 9,
+    "sizeY": 10,
+    "sizeZ": 10,
+    "blocks": [
+        {
+            "x": 1,
+            "y": 2,
+            "z": 6,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 6,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 7,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 6,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 7,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 6,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 7,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 6,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 7,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 5,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 5,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 7,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 7,
+            "z": 6,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 2,
+            "y": 7,
+            "z": 7,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": false
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": false
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": false
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 4,
+            "colorName": "Peach",
+            "isOuter": false
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 5,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 5,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 7,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": 6,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": 7,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 8,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 2,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 3,
+            "colorName": "Orange",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 2,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 4,
+            "colorName": "Peach",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 5,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 1,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 5,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 1,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 2,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 6,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 7,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 1,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 2,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 2,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 2,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 3,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 3,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 3,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "z": 4,
+            "colorName": "Orange",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 4,
+            "colorName": "Peach",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 5,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 5,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 7,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 6,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 7,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 2,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 2,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 2,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 5,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 3,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 5,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 4,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 5,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 7,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 6,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 7,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 3,
+            "z": 6,
+            "colorName": "Yellow",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 3,
+            "z": 7,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 6,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 7,
+            "colorName": "Orange",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 6,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 7,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 6,
+            "colorName": "Peach",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 7,
+            "colorName": "Peach",
+            "isOuter": true
+        }
+    ]
+}

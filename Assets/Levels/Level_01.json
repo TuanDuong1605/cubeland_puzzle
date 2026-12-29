@@ -1,0 +1,24 @@
+{
+    "levelName": "Level_01",
+    "difficulty": 1,
+    "stacks": [
+        {
+            "stackName": "Stack 1",
+            "shells": [
+                {
+                    "colorName": "Yellow",
+                    "count": 100
+                }
+            ]
+        },
+        {
+            "stackName": "Stack 2",
+            "shells": [
+                {
+                    "colorName": "Red",
+                    "count": 10
+                }
+            ]
+        }
+    ]
+}

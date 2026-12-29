@@ -1,0 +1,1065 @@
+{
+    "levelName": "Lv1",
+    "sizeX": 12,
+    "sizeY": 14,
+    "sizeZ": 14,
+    "blocks": [
+        {
+            "x": 3,
+            "y": 4,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 8,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 8,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 8,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 3,
+            "y": 8,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 10,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 10,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 10,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 8,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 8,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 8,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 8,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 8,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 4,
+            "y": 9,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 10,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 8,
+            "colorName": "Green",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 9,
+            "colorName": "Green",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 10,
+            "colorName": "Green",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 4,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 10,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "z": 3,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "z": 4,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 5,
+            "y": 9,
+            "z": 3,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 10,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 9,
+            "colorName": "Green",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 10,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 10,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 8,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 8,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 8,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 8,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 6,
+            "y": 8,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 3,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 3,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 3,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": false
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": 5,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 7,
+            "y": 9,
+            "z": 9,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 8,
+            "y": 5,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 8,
+            "y": 5,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 8,
+            "y": 5,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 8,
+            "y": 6,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 8,
+            "y": 6,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 8,
+            "y": 6,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 8,
+            "y": 7,
+            "z": 6,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 8,
+            "y": 7,
+            "z": 7,
+            "colorName": "Purple",
+            "isOuter": true
+        },
+        {
+            "x": 8,
+            "y": 7,
+            "z": 8,
+            "colorName": "Purple",
+            "isOuter": true
+        }
+    ]
+}
